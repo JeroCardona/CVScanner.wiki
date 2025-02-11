@@ -1,4 +1,4 @@
-# Scope
+# Scope 🔭
 
 The MVP (Minimum Viable Product) will focus on digitizing and standardizing resume information to optimize the review process for recruiters. The system will allow candidates to scan their physical resumes or upload them in digital formats, use artificial intelligence to verify data integrity and correct inconsistencies, and automatically send the organized version to the recruiter’s email.
 Differences between the MVP and the complete **solution**:
