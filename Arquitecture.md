@@ -71,3 +71,64 @@ The MVP will be designed to efficiently process and standardize resumes while ma
 - Email Transmission: SMTP-based services (e.g., Gmail API, SendGrid Free Tier).
 
 This structure ensures that the MVP remains lightweight, cost-effective, and efficient, while also allowing for future scalability with more robust services if needed. 🚀
+
+-------
+
+# Domain Modeling: Entities & Relationships 📈
+
+------
+
+# Component Description 🧩
+
+
+The architecture of the system is modular, ensuring scalability and maintainability. The solution is divided into three main subsystems:
+1️) Mobile Application Subsystem (User-Facing)
+2️) Processing & AI Subsystem (Backend Services)
+3️) Email Delivery Subsystem (Resume Transmission)
+Each subsystem contains several components responsible for specific functionalities.
+
+### 1️) Mobile Application Subsystem (Flutter/React Native)
+This is the front-end layer where candidates interact with the system.
+
+🔹 📱 UI/UX Component
+- Provides an intuitive interface for scanning, uploading, and verifying resumes.
+- Implements accessibility features (high-contrast mode, screen readers).
+
+🔹 📄 OCR Component (Google ML Kit)
+- Converts scanned resumes (physical documents) into editable text.
+- Extracts structured data such as name, contact details, and work experience.
+
+🔹 📤 Resume Upload Component
+- Allows users to upload digital resumes (.pdf, .docx).
+- Converts documents into a format compatible with AI validation.
+
+🔹 🔗 API Communication Component
+- Manages communication between the app and backend services.
+- Ensures secure transmission of data via encrypted API requests.
+
+### 2️) Processing & AI Subsystem (Cloud-Based)
+This backend layer processes resumes, validates their content, and generates structured outputs.
+
+🔹 🧠 AI Validation Component
+- Analyzes resume content for missing or inconsistent data.
+- Suggests corrections or requests additional input from the user.
+- Uses lightweight NLP (Natural Language Processing) models.
+
+🔹 📑 Resume Standardization Component
+- Formats validated resume data into a standardized template.
+- Ensures consistency in structure and readability for recruiters.
+
+🔹 📎 Temporary Storage Component
+- Stores resumes only during processing (data is deleted post-transmission).
+- Uses serverless storage to minimize costs.
+
+### 3️) Email Delivery Subsystem (Automated Resume Submission)
+Once processing is complete, this subsystem sends the structured resume to the recruiter's email.
+
+🔹 📧 Email Formatting Component
+- Converts the final resume into a well-structured email attachment.
+- Adds metadata such as timestamps and unique resume IDs.
+
+🔹 📨 Email Transmission Component
+- Uses SMTP-based services (Gmail API, SendGrid Free Tier).
+- Implements retry logic to handle failed email deliveries.
