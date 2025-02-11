@@ -132,3 +132,7 @@ Once processing is complete, this subsystem sends the structured resume to the r
 🔹 📨 Email Transmission Component
 - Uses SMTP-based services (Gmail API, SendGrid Free Tier).
 - Implements retry logic to handle failed email deliveries.
+
+------
+
+# System Component Diagram
