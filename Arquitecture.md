@@ -20,13 +20,13 @@ Differences between the MVP and the complete **solution**:
 
 This MVP will validate the system’s core functionality and gather user feedback before expanding its capabilities in future iterations.
 
+-------
 
-
-# System Dimensions & Non-Functional Requirements
+# System Dimensions & Non-Functional Requirements 📱
 
 The MVP will be designed to efficiently process and standardize resumes while maintaining low operational costs. Since this is a school project, we will prioritize free or low-cost services and ensure that the architecture allows for future scalability with paid solutions if needed.
 
-### System Dimensions 📱
+### System Dimensions 
 
 📌 Expected Response Times:
 - OCR processing (Google ML Kit): ~2-4 seconds per page.
