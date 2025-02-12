@@ -11,5 +11,5 @@ CV Scanner AI is a mobile application designed to scan physical resumes, extract
 
 ## Explore More 🔗
 - [Arquitecture](https://github.com/JeroCardona/CVScanner/wiki/Arquitecture)
-- [User story mapping and Product Backlog]
+- [User story mapping and Product Backlog](https://github.com/JeroCardona/CVScanner/wiki/User-Story-Mapping-&-Product-Backlog)
 
