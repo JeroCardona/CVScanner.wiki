@@ -82,9 +82,10 @@ This structure ensures that the MVP remains lightweight, cost-effective, and eff
 
 
 The architecture of the system is modular, ensuring scalability and maintainability. The solution is divided into three main subsystems:
-1️) Mobile Application Subsystem (User-Facing)
-2️) Processing & AI Subsystem (Backend Services)
-3️) Email Delivery Subsystem (Resume Transmission)
+- 1️) Mobile Application Subsystem (User-Facing)
+- 2️) Processing & AI Subsystem (Backend Services)
+- 3️) Email Delivery Subsystem (Resume Transmission)
+
 Each subsystem contains several components responsible for specific functionalities.
 
 ### 1️) Mobile Application Subsystem (Flutter/React Native)
@@ -136,3 +137,42 @@ Once processing is complete, this subsystem sends the structured resume to the r
 ------
 
 # System Component Diagram
+
+![System Component Diagram](https://github.com/user-attachments/assets/d42b3dad-d2c1-4de6-b0bf-fbe108e2eef6)
+
+### System Architecture Justification
+
+The proposed architecture is designed to ensure modularity, scalability, and efficiency in handling resume processing and validation. The system is structured into three main subsystems, each with well-defined responsibilities and communication pathways.
+
+1. Mobile Application Subsystem
+
+- This subsystem serves as the user interface, providing an intuitive and accessible platform for candidates to submit their resumes.
+- The UI/UX Component ensures a seamless user experience with accessibility features.
+- The OCR Component extracts text from scanned resumes, enabling digital processing.
+- The Resume Upload Component handles document uploads in various formats (.pdf, .docx) for further validation.
+- The API Communication Component securely transmits resume data to the backend via RESTful API requests.
+- This separation allows independent updates to the mobile app without affecting backend operations.
+
+2. Processing & AI Subsystem
+
+- This cloud-based subsystem is responsible for resume validation, standardization, and temporary data storage.
+- The AI Validation Component performs data integrity checks, identifying inconsistencies and missing details using NLP techniques.
+- The Resume Standardization Component ensures all resumes follow a uniform structure, improving recruiter readability.
+- The Temporary Storage Component minimizes storage costs by only retaining resumes during processing.
+- This subsystem optimizes resource usage by leveraging cloud-based computation and transient storage.
+
+3. Email Delivery Subsystem
+
+- Once resumes are processed, this subsystem ensures structured email delivery to recruiters.
+- The Email Formatting Component structures resumes into professional email attachments with metadata.
+- The Email Transmission Component ensures reliable email delivery via SMTP/Gmail API, with retry logic for failed attempts.
+- This separation ensures email functionality remains independent from core processing, facilitating future integration with other communication channels.
+
+### Architectural Benefits
+
+- ✅ Scalability: The cloud-based AI processing allows dynamic resource allocation based on workload.
+- ✅ Modularity: Each subsystem operates independently, enabling easier maintenance and updates.
+- ✅ Security: API communication enforces encrypted data transmission, ensuring confidentiality.
+- ✅ Efficiency: Temporary data storage minimizes resource consumption, optimizing cost and performance.
+
+By adopting this structured approach, the system ensures a seamless, secure, and scalable resume processing solution.
