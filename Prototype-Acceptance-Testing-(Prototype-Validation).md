@@ -1,3 +1,11 @@
+# Prototype Sketch
+
+[Prototype](https://www.figma.com/proto/fBxD4zqIFwmuukHZf8iEXv/Prototype?node-id=16-34&t=TIwwVOHOpACXaAUU-1&starting-point-node-id=1%3A5)
+
+------
+
+# Prototype Acceptance Testing
+
 ### **Scanning and Digitization Module**
 
 | Test Case ID | Scenario | Test Steps | Expected Result | Actual Result | Status | Comments |
