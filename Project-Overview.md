@@ -40,6 +40,8 @@ The mobile application enables users to scan resumes, including physical copies,
 
 ## Context Diagram 
 
+![Context Diagram](https://github.com/user-attachments/assets/6993739e-8809-409f-b07f-5bc3dffe4799)
+
 ------
 
 # Interaction Process
