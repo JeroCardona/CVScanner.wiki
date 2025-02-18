@@ -18,7 +18,7 @@ Differences between the MVP and the complete **solution**:
 - Integration with job platforms for direct applications.
 - Employer dashboard with advanced candidate filters.
 
-This MVP will validate the system’s core functionality and gather user feedback before expanding its capabilities in future iterations.
+### This MVP will validate the system’s core functionality and gather user feedback before expanding its capabilities in future iterations.
 
 -------
 
@@ -70,11 +70,108 @@ The MVP will be designed to efficiently process and standardize resumes while ma
 - AI Processing: Lightweight NLP models for resume validation (potential integration with TensorFlow Lite).
 - Email Transmission: SMTP-based services (e.g., Gmail API, SendGrid Free Tier).
 
-This structure ensures that the MVP remains lightweight, cost-effective, and efficient, while also allowing for future scalability with more robust services if needed. 🚀
+### This structure ensures that the MVP remains lightweight, cost-effective, and efficient, while also allowing for future scalability with more robust services if needed. 🚀
 
 -------
 
 # Domain Modeling: Entities & Relationships 📈
+
+![Domain Model](https://github.com/user-attachments/assets/07bf4d94-be7c-4d61-b874-af6e937aed3d)
+
+## User: 
+Represents an individual interacting with the application. A user can upload or scan their resume for processing.
+
+> Attributes:
+
+* id (int): Unique identifier for the user.
+
+* name (String): User's full name.
+
+* email (String): Contact email.
+
+* cv (Array[Resume]): List of resumes associated with the user.
+
+> Methods:
+
+* importCv(): Allows the user to upload an existing resume.
+
+* takePhotoCv(): Enables the user to take a picture of a physical resume.
+
+* Getters and Setters for attribute management.
+
+## Resume:
+Represents a CV uploaded or scanned by the user, which will be validated and formatted.
+
+> Attributes:
+
+* id (int): Unique identifier for the resume.
+
+* user (User): Reference to the owner of the resume.
+
+* content (String): Extracted text from the resume.
+
+* format (Array): Defines the original format of the document.
+
+* status (boolean): Indicates if the resume has been validated.
+
+* validationAi (ValidationAI): Instance responsible for validation.
+
+> Methods:
+
+* Getters and Setters.
+
+## ValidationAI:
+Represents the AI module responsible for analyzing and validating resume content.
+
+> Attributes:
+
+* id (int): Unique identifier for the validation instance.
+
+* user (User): The user whose resume is being validated.
+
+* format (Array): Formats checked for validation.
+
+* resume (Resume): The resume under validation.
+
+> Methods:
+
+* Getters and Setters.
+
+## FinalResume:
+Stores the processed and formatted version of a validated resume, ready for submission.
+
+> Attributes:
+
+* id (int): Unique identifier for the final resume.
+
+* user (User): The owner of the resume.
+
+* content (String): The formatted content.
+
+* format (Array): The final format applied.
+
+> Methods:
+
+* changeFormat(): Allows reformatting of the resume.
+
+* sendResume(): Sends the final resume to the recruiter’s email.
+
+* Getters and Setters.
+
+## Relationships Between Entities:
+
+* A User can have multiple Resumes.
+
+* Each Resume belongs to one User.
+
+* A Resume is processed by ValidationAI.
+
+* A FinalResume is created from a validated Resume.
+
+* The FinalResume is formatted and sent via email.
+
+
+### This structure defines the core interactions within the system, ensuring a streamlined process for resume scanning, validation, formatting, and submission.
 
 ------
 
@@ -175,4 +272,4 @@ The proposed architecture is designed to ensure modularity, scalability, and eff
 - ✅ Security: API communication enforces encrypted data transmission, ensuring confidentiality.
 - ✅ Efficiency: Temporary data storage minimizes resource consumption, optimizing cost and performance.
 
-By adopting this structured approach, the system ensures a seamless, secure, and scalable resume processing solution.
+### By adopting this structured approach, the system ensures a seamless, secure, and scalable resume processing solution.
