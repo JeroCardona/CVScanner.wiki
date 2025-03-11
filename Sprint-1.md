@@ -1,0 +1,1 @@
+This sprint's purpose was to implement a basic interface for development visualization, as well as making use of google's text recognition with pictures taken from any device hosting the app or PDF Files uploaded directly to it. 
