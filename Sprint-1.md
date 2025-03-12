@@ -1,5 +1,5 @@
 This sprint's purpose was to implement a basic interface for development visualization, as well as making use of google's text recognition with pictures taken from any device hosting the app or PDF Files uploaded directly to it. 
-# Evidencias
+# Evidence
 ### Febrero 12
 Responsibility division, project setup, library and dependency instalation. \
 ![Screenshot 2025-03-11 191659|600](https://github.com/user-attachments/assets/d22cdafa-aa0a-41f1-9e62-a10733d6a5d7)
