@@ -7,12 +7,12 @@ Responsibility division, project setup, library and dependency instalation. \
 ### February 19
 Basic interface development. \
 \
-<img src="https://github.com/user-attachments/assets/7361ac5c-ddc8-422a-a69f-e30b3b95f478" alt="Call1" width="400">
+<img src="https://github.com/user-attachments/assets/7361ac5c-ddc8-422a-a69f-e30b3b95f478" alt="Reunion1" width="400">
 ### February 26
 Interface completion, camera and database integration. \
 \
-<img src="https://github.com/user-attachments/assets/b97f7124-c755-48ad-828c-55bb1d90cfa5" alt="Call1" width="400">
+<img src="https://github.com/user-attachments/assets/b97f7124-c755-48ad-828c-55bb1d90cfa5" alt="Call2" width="400">
 ### March 5
 Text recognition from uploaded PDFs and photos. Acquirable via PDF download. \
 \
-<img src="https://github.com/user-attachments/assets/eb9f5033-2bb1-42e2-a74d-8b06c7475b54" alt="Call1" width="400">
+<img src="https://github.com/user-attachments/assets/eb9f5033-2bb1-42e2-a74d-8b06c7475b54" alt="Reunion2" width="400">
