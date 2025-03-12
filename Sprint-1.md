@@ -18,41 +18,42 @@ Text recognition from uploaded PDFs and photos. Acquirable via PDF download. \
 <img src="https://github.com/user-attachments/assets/eb9f5033-2bb1-42e2-a74d-8b06c7475b54" alt="Reunion2" width="400">
 
 # Testing Cases
-## TC-001: User Registration
-- **Story**: As a new user, I want to register in the application
-- **Steps**: Open app → Tap "Register" → Enter data → Confirm
-- **Data**: Email: test@example.com, Password: Test123!
-- **Expected Result**: User created and stored in DB, redirected to main screen
-
-## TC-002: Login
-- **Story**: As a registered user, I want to access the application
-- **Steps**: Open app → Enter credentials → Login
-- **Data**: Email: test@example.com, Password: Test123!
-- **Expected Result**: Access granted, user data loaded
-
-## TC-003: Image Capture
-- **Story**: As a user, I want to take a photo of a document
+## TC-001: Image Storage
+- **Story**: As a candidate, I want to scan my paper resume to digitize and send it easily.
 - **Steps**: Access camera function → Frame document → Capture
 - **Data**: N/A
 - **Expected Result**: Image captured and temporarily stored
 
-## TC-004: Text Detection in Image
-- **Story**: As a user, I want to extract text from an image
+## TC-002: Text Extraction
+- **Story**: As a candidate, I want to scan my paper resume to digitize and send it easily.
 - **Steps**: Take photo → Wait for processing
 - **Data**: Image with legible text
 - **Expected Result**: Text correctly extracted from the image
 
-## TC-005: PDF Upload
-- **Story**: As a user, I want to upload an existing PDF
+## TC-003: PDF Upload
+- **Story**: As a candidate, I want to upload my resume in PDF or image format so the application can process it.
 - **Steps**: Select "Upload PDF" → Choose file → Confirm
 - **Data**: test_file.pdf (valid document)
 - **Expected Result**: PDF successfully uploaded to the application
 
-## TC-006: Text Extraction from PDF
-- **Story**: As a user, I want to extract text from a PDF
+## TC-004: Text Detection in PDF
+- **Story**: As a candidate, I want to upload my resume in PDF or image format so the application can process it.
 - **Steps**: Upload PDF → Wait for processing
 - **Data**: PDF with selectable text
 - **Expected Result**: Text correctly extracted from the PDF
+
+## TC-005: Multiple Photos taken
+- **Story**: As a candidate, I want to scan my paper resume to digitize and send it easily.
+- **Steps**: Capture photo → Wait for processing → Capture Photo
+- **Data**: N/A
+- **Expected Result**: Previous image discarded.
+- **Result**: Both images were saved, along with their respective extracted texts.
+
+## TC-006: PDF Generation
+- **Story**: As a candidate, I want to download my resume as a PDF after the application has processed it.
+- **Steps**: Take picture → Wait for processing → Download PDF
+- **Data**: PDF with selectable text
+- **Expected Result**: Generated PDF File downloaded correctly.
 
 ## TC-007: PDF Generation from Image
 - **Story**: As a user, I want to generate a PDF from a photo
@@ -64,4 +65,5 @@ Text recognition from uploaded PDFs and photos. Acquirable via PDF download. \
 - **Story**: As a user, I want to include several photos in a single PDF
 - **Steps**: Take photo 1 → Take photo 2 → Take photo 3 → Generate PDF
 - **Data**: Multiple images with text
-- **Expected Result**: PDF generated with separate sections for each image
+- **Expected Result**: Text overlaps / Replaces last text
+- **Result**: PDF Generated with both images separated by section.
