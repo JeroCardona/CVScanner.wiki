@@ -1,35 +1,35 @@
-# Resumen Ejecutivo: CVScanner
+# Executive Summary
 
-## Descripción del Negocio
-CVScanner es una aplicación de escaneo y estructuración de hojas de vida, diseñada para optimizar el proceso de reclutamiento tanto para aspirantes como para empleadores. Mediante el uso de Inteligencia Artificial, la aplicación proporciona feedback en tiempo real, plantillas modificables y adaptación automática de cualquier currículum escaneado.
+## Business Description
+CVScanner is a resume scanning and structuring application designed to optimize the recruitment process for both job seekers and employers. Using Artificial Intelligence, the app provides real-time feedback, customizable templates, and automatic adaptation of any scanned resume.
 
-## Equipo Fundador
-Nuestro equipo está conformado por Juan Andrés Montoya, Jerónimo Cardona, Juan Sebastián Aguilar, Tomás Zuleta y Verónica Zapata, profesionales comprometidos con la transformación digital del proceso de reclutamiento.
+## Founding Team
+Our team consists of Juan Andrés Montoya, Jerónimo Cardona, Juan Sebastián Aguilar, Tomás Zuleta, and Verónica Zapata, professionals committed to the digital transformation of the recruitment process.
 
-## Propuesta de Valor
-CVScanner ofrece:
-- Feedback en tiempo real sobre contenido faltante o sobrante en hojas de vida
-- Sugerencias de mejora para estructura y formato
-- Plantillas modificables adaptables automáticamente a cualquier CV escaneado
-- Digitalización instantánea de currículos físicos
-- Estandarización de formatos para facilitar la comparación entre candidatos
+## Value Proposition
+CVScanner offers:
+- Real-time feedback on missing or excessive content in resumes
+- Improvement suggestions for structure and format
+- Customizable templates that automatically adapt to any scanned CV
+- Instant digitization of physical resumes
+- Standardization of formats to facilitate comparison between candidates
 
-## Mercado Objetivo
-Nuestro mercado objetivo se divide en dos segmentos principales:
+## Target Market
+Our target market is divided into two main segments:
 
-**Aspirantes a empleo**: Individuos que buscan optimizar sus hojas de vida y ahorrar tiempo en el proceso de aplicación, eliminando el sesgo humano en la construcción de sus currículos.
+**Job seekers**: Individuals looking to optimize their resumes and save time in the application process, eliminating human bias in building their CVs.
 
-**Empresas y reclutadores**: Organizaciones que buscan digitalizar y estandarizar el proceso de recepción y evaluación de hojas de vida, facilitando la búsqueda de candidatos idóneos al eliminar la variabilidad en estructura y formato.
+**Companies and recruiters**: Organizations seeking to digitize and standardize the process of receiving and evaluating resumes, facilitating the search for suitable candidates by eliminating variability in structure and format.
 
-## Análisis de Competencia
-- **Kickresume**: Ofrece plantillas profesionales y escritura asistida por IA, pero se enfoca en crear CVs desde cero sin aprovechar información ya estructurada.
-- **CamScanner**: Permite digitalizar documentos a PDF, pero carece de funcionalidades específicas para hojas de vida.
-- **Monica**: Herramienta de IA que evalúa el contenido de CVs existentes y sugiere mejoras, pero no cuenta con capacidades de escaneo.
+## Competitive Analysis
+- **Kickresume**: Offers professional templates and AI-assisted writing, but focuses on creating CVs from scratch without leveraging already structured information.
+- **CamScanner**: Allows digitizing documents to PDF, but lacks specific functionalities for resumes.
+- **Monica**: AI tool that evaluates existing CV content and suggests improvements, but does not have scanning capabilities.
 
-## Objetivos
+## Objectives
 
-### Corto Plazo
-Finalizar el desarrollo de la aplicación con todas las funcionalidades básicas (escaneo, feedback en tiempo real, plantillas modificables) y lanzarla al mercado.
+### Short-Term
+Finalize the development of the application with all basic functionalities (scanning, real-time feedback, customizable templates) and launch it to market.
 
-### Largo Plazo
-Expandir la presencia de CVScanner a nivel nacional, con adaptaciones para diferentes mercados laborales y requisitos regionales.
+### Long-Term
+Expand CVScanner's presence nationally, with adaptations for different job markets and regional requirements.
