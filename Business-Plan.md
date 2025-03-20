@@ -204,7 +204,7 @@ CVScanner's value lies in being the first comprehensive solution that addresses 
 | Month 3 | AI Verification and Validation Module | IN PROGRESS | Development of error detection algorithms, consistency checks, recommendation engine |
 | Month 4 | Organization and Standardization Module | PLANNED | Creation of template system, preview functionality, data persistence mechanisms |
 | Month 5 | Security and Authentication Module | PLANNED | Implementation of user authentication, data encryption, access management |
-| Month 6 | Testing and Integration | PLANNED | Full system integration, beta testing with limited user group, bug fixing |
+| Month 6 | Testing and Integration | PLANNED | Full system integration, bug fixing |
 
 ## Resources
 
@@ -212,15 +212,19 @@ The successful implementation of CVScanner requires the following resources:
 **Technical resources:**
 - Development Infrastructure:
   - CI/CD pipeline tools
-  - Mobile development SDKs (iOS and Android)
+  - Mobile development SDKs (Android)
 - AI and Data Processing:
   - OCR processing capacity for 10,000 documents monthly
   - Machine learning processing resources
   - Data storage with appropriate security compliance
 - Testing Resources:
-  - Device testing lab (physical and virtual)
+  - Device testing lab
 
 **Human Resources:**
+- 2 Backend Developers
+- 1 UX Developer
+- 1 Software Architect
+- 1 Development Tester
 
 **Legal Resources:**
 - Privacy policy and terms of service development
