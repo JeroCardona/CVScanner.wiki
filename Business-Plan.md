@@ -144,3 +144,54 @@ The digital resumé building industry has experienced exponential growth in the 
 1. **Universal Access**: Solution that serves all users from all walks of life, all levels of digital knowledge, all social classes, all races, etc.
 2. **Physical-Digital bridge**: Seamless transition between an in-paper resume and a PDF file for easy management.
 3. **Contextual AI Functionality**: Adaptability to different job markets and company-specific templates and preferences.
+
+# Product Analysis (CVScanner)
+
+## Product/Service Description
+
+CVScanner is a mobile application that combines optical character recognition (OCR) technology with artificial intelligence to digitize, analyze, and optimize resumes. The main functionalities include:
+- Instant scanning and digitization of physical resumés using the device's camera
+- Automatic recognition of key resume sections and data
+- Content analysis system that identifies strengths and weaknesses in structure and writing
+- Personalized real-time recommendations to improve impact on recruiters 
+- Library of professional templates automatically adaptable to scanned information
+- Conversion to standard formats (PDF, DOCX) compatible with ATS (Applicant Tracking Systems)
+- Cloud storage with option to share directly with recruiters
+
+CVScanner's value lies in being the first comprehensive solution that addresses the entire CV cycle: from digitization to professional optimization and distribution. Unlike competitors who focus on partial aspects of the process, CVScanner offers the complete transformation of any existing CV into a customized document through an intuitive scan-analyze-improve process that saves time and increases chances of success for both candidates and recruiters.
+
+### Advantages
+#### For job seekers:
+- Significant reduction in time invested in creating and updating professional curriculum
+- Minimization of personal bias in CV development through criteria determined by industry relevance
+- Quick adaptation of the same resume to different formats according to the target sector or company
+- Automated feedback
+- Ease of distributing resumes in digital format optimized for ATS
+
+#### For companies and recruiters:
+- Standardization of formats that facilitate candidate selection processes
+- Reduction of time in the initial document review thanks to homogeneous structure
+- Elimination of manual transcription errors when digitizing on-paper CV's
+- Possibility of receiving all profiles in a customized corporate template
+- Potential integration with existing recruitment systems (ATS)
+
+
+CVScanner's value lies in being the first comprehensive solution that addresses the entire CV cycle: from digitization to professional optimization and distribution. Unlike competitors who focus on partial aspects of the process, CVScanner offers the complete transformation of any existing CV into a customized document through an intuitive scan-analyze-improve process that saves time and increases chances of success for both candidates and recruiters.
+
+
+## Product Life Cycle
+
+### Understanding of the product/service life cycle
+The projected life cycle for CVScanner contemplates the following stages:
+
+1. **Introduction** (0-3 months): Launch of basic version with core functionalities of scanning, analysis, and predefined templates. Focus on user feedback and iterative improvement.
+- Development of MVP (Minimum Viable Product) with core functionalities
+- Beta program with universities and professional development centers for validation
+- User acquisition strategy with freemium model for job seekers
+- Strategic alliances with small and medium-sized companies for recruiter-side testing
+
+2. **Growth** (3-6 months): Expansion of advanced functionalities, such as deep semantic analysis, integration with employment platforms, and advanced customization. Expansion to focused international markets.
+- Implementation of advanced AI to improve analysis accuracy
+- API development for integration with existing job platforms
+- Expansion of commercial team for corporate client acquisition
+- Launch of premium subscription model for job seekers and companies
