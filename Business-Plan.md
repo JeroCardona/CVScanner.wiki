@@ -109,39 +109,38 @@ The digital resumé building industry has experienced exponential growth in the 
 - **Pain Points**: On average, corporate job openings attract 250 resumes, making it challenging for employers to thoroughly assess each application. Physical resumes only further inconvenience the process.
 - **Preferences**: 83% of recruiters are more likely to hire candidates with well-formatted resumes. ([Enhancv](https://enhancv.com/blog/resume-statistics/))
 
-## Análisis de Competencia
+## Competitive Analysis
 
-### Competidores Directos:
+### Direct competitors:
 
 #### 1. Kickresume
-- **Fortalezas**: Plantillas visualmente atractivas, herramientas de redacción asistida, presencia internacional.
-- **Debilidades**: No ofrece digitalización de CV físicos, curva de aprendizaje pronunciada, costo elevado para funcionalidades premium.
-- **Diferenciación CVScanner**: Nuestro enfoque en la transformación de físico a digital y la simplicidad de uso nos distingue para usuarios con menor alfabetización digital.
+- **Strengths**: Visually interesting templates, assisted redaction tools, international presence.
+- **Weaknesses**: No digitization service for physical CVs, steep learning curve, high price for premium functionalities.
+- **Difference with CVScanner**: Our focus on conversion from paper to digital and usage simplicity/accessibility makes us stand out amongst users with less digital knowledge, which are one of our main target audiences.
 
 #### 2. CamScanner
-- **Fortalezas**: Excelente tecnología de escaneo, amplia base de usuarios, interfaz familiar.
-- **Debilidades**: Falta de funcionalidades específicas para CV, ausencia de retroalimentación basada en IA, no ofrece plantillas para currículums.
-- **Diferenciación CVScanner**: Nuestra especialización en currículums y retroalimentación basada en IA nos posiciona como una solución específica para el mercado laboral.
+- **Strengths**: High scanning tech, ample user-base, straightforward interface.
+- **Weaknesses**: No functionality directed towards curriculum building.
+- **Difference with CVScanner**: Our job seeking-centered development expands on CamScanner's capabilities and directs our services towards a job market solution.
 
 #### 3. Monica
-- **Fortalezas**: Potente análisis de contenido, sugerencias detalladas de mejora, integración con redes profesionales.
-- **Debilidades**: Sin capacidad de escaneo, orientado exclusivamente a usuarios con alta alfabetización digital, limitaciones en personalización.
-- **Diferenciación CVScanner**: Nuestra combinación de digitalización y análisis ofrece una solución completa que abarca todo el proceso.
+- **Strengths**: Strong content analysis, detailed improvement suggestions, integration with professional networks.
+- **Weaknesses**: No scanning capabilities, oriented almost exclusively toward users with high digital knowledge, limited customization.
+- **Difference with CVScanner**: We combine digitization with curriculum building, alongside accessibility, for a complete solution at the hands of every type of user.
 
-### Competidores Indirectos:
+### Indirect competitors:
 
 #### 1. LinkedIn
-- **Fortalezas**: Amplia adopción, posibilidad de actualización continua, visibilidad directa para reclutadores.
-- **Debilidades**: Formato rígido, limitada personalización, no resuelve la necesidad de CV descargables/enviables.
-- **Diferenciación CVScanner**: Ofrecemos portabilidad y adaptabilidad que complementa la presencia en plataformas como LinkedIn.
+- **Strengths**: Widespread use, direct contact with recruiters.
+- **Weaknesses**: Rigid format, limited cuztomization, no functionality to download or directly send CV.
+- **Difference with CVScanner**: Portability and adaptability that complements presence in platforms like LinkedIn.
 
-#### 2. Soluciones integradas de RRHH (Workday, SAP SuccessFactors)
-- **Fortalezas**: Integración completa con sistemas empresariales, análisis avanzado, manejo de grandes volúmenes.
-- **Debilidades**: Costo prohibitivo para PyMEs, complejidad de implementación, enfoque exclusivo en grandes corporaciones.
-- **Diferenciación CVScanner**: Nuestra solución accesible y flexible ofrece beneficios similares a un costo significativamente menor.
+#### 2. Integrated HR Solutions (Workday, SAP SuccessFactors)
+- **Strengths**: Complete integration with company systems, advanced analysis, high volume of data management.
+- **Weaknesses**: Out of reach financially for smaller companies, hard to implement and integrate, focus practically exclusive to big corporations.
+- **Difference with CVScanner**: We present and accessible and simpler solution at a much more affordable price.
 
-### Ventajas Competitivas de CVScanner:
-1. **Universalidad de acceso**: Única solución que atiende efectivamente a usuarios con diferentes niveles de alfabetización digital.
-2. **Puente físico-digital**: Solución pionera en la integración perfecta entre documentos físicos y plataformas digitales.
-3. **IA contextual**: Algoritmos adaptados a mercados laborales específicos, considerando tendencias regionales e industriales.
-4. **Democratización tecnológica**: Acceso a tecnología avanzada sin barreras económicas o técnicas significativas.
+### Competitive advantages of CVScanner:
+1. *Universal Access**: Solution that serves all users from all walks of life, all levels of digital knowledge, all social classes, all races, etc.
+2. **Physical-Digital bridge**: Seamless transition between an in-paper resume and a PDF file for easy management.
+3. **Contextual AI Functionality**: Adaptability to different job markets and company-specific templates and preferences.
