@@ -145,7 +145,7 @@ The digital resumé building industry has experienced exponential growth in the 
 2. **Physical-Digital bridge**: Seamless transition between an in-paper resume and a PDF file for easy management.
 3. **Contextual AI Functionality**: Adaptability to different job markets and company-specific templates and preferences.
 
-# Product Analysis (CVScanner)
+# Product Analysis
 
 ## Product/Service Description
 
