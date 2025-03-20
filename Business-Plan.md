@@ -236,17 +236,17 @@ The successful implementation of CVScanner requires the following resources:
 ## Risk Analysis
 
 **Technical Risks:**
-1. **OCR Accuracy Limitations** - The scanning and digitization module may struggle with handwritten text, unusual fonts, or poor-quality document images.
-2. **AI Performance Gaps** - The AI verification module may not achieve sufficient accuracy in identifying improvements or inconsistencies in resumes.
-3. **Integration Failures** - Challenges in seamlessly connecting all five modules into a cohesive application.
+-**OCR Accuracy Limitations:** The scanning and digitization module may struggle with handwritten text, unusual fonts, or poor-quality document images.
+-**AI Performance Gaps:** The AI verification module may not achieve sufficient accuracy in identifying improvements or inconsistencies in resumes.
+-**Integration Failures:** Challenges in seamlessly connecting all five modules into a cohesive application.
 
 **Market Risks:**
-4. **User Adoption Barriers** - Potential resistance from users accustomed to traditional resume creation methods.
-5. **Competitive Response** - Existing players (Kickresume, CamScanner, Monica) developing similar integrated solutions.
+-**User Adoption Barriers:** Potential resistance from users accustomed to traditional resume creation methods.
+-**Competitive Response:** Existing players (Kickresume, CamScanner, Monica) developing similar integrated solutions.
 
 **Operational Risks:**
-6. **Development Timeline Delays** - Inability to complete remaining modules within the three-month timeframe.
-7. **Security Vulnerabilities** - Potential data breaches or privacy concerns with sensitive personal information.
+-**Development Timeline Delays:** Inability to complete remaining modules within the three-month timeframe.
+-**Security Vulnerabilities:** Potential data breaches or privacy concerns with sensitive personal information.
 
 ## Risk Probability And Impact
 
