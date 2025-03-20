@@ -147,7 +147,7 @@ The digital resumé building industry has experienced exponential growth in the 
 
 # Product Analysis
 
-## Product/Service Description
+## Product Description
 
 CVScanner is a mobile application that combines optical character recognition (OCR) technology with artificial intelligence to digitize, analyze, and optimize resumes. The main functionalities include:
 - Instant scanning and digitization of physical resumés using the device's camera
