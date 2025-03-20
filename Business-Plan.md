@@ -141,6 +141,6 @@ The digital resumé building industry has experienced exponential growth in the 
 - **Difference with CVScanner**: We present and accessible and simpler solution at a much more affordable price.
 
 ### Competitive advantages of CVScanner:
-1. *Universal Access**: Solution that serves all users from all walks of life, all levels of digital knowledge, all social classes, all races, etc.
+1. **Universal Access**: Solution that serves all users from all walks of life, all levels of digital knowledge, all social classes, all races, etc.
 2. **Physical-Digital bridge**: Seamless transition between an in-paper resume and a PDF file for easy management.
 3. **Contextual AI Functionality**: Adaptability to different job markets and company-specific templates and preferences.
