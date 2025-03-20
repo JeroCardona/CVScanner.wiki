@@ -160,15 +160,15 @@ CVScanner is a mobile application that combines optical character recognition (O
 
 CVScanner's value lies in being the first comprehensive solution that addresses the entire CV cycle: from digitization to professional optimization and distribution. Unlike competitors who focus on partial aspects of the process, CVScanner offers the complete transformation of any existing CV into a customized document through an intuitive scan-analyze-improve process that saves time and increases chances of success for both candidates and recruiters.
 
-### Advantages
-#### For job seekers:
+## Advantages
+### For job seekers:
 - Significant reduction in time invested in creating and updating professional curriculum
 - Minimization of personal bias in CV development through criteria determined by industry relevance
 - Quick adaptation of the same resume to different formats according to the target sector or company
 - Automated feedback
 - Ease of distributing resumes in digital format optimized for ATS
 
-#### For companies and recruiters:
+### For companies and recruiters:
 - Standardization of formats that facilitate candidate selection processes
 - Reduction of time in the initial document review thanks to homogeneous structure
 - Elimination of manual transcription errors when digitizing on-paper CV's
@@ -180,9 +180,6 @@ CVScanner's value lies in being the first comprehensive solution that addresses 
 
 
 ## Product Life Cycle
-
-### Understanding of the product/service life cycle
-The projected life cycle for CVScanner contemplates the following stages:
 
 1. **Introduction** (0-3 months): Launch of basic version with core functionalities of scanning, analysis, and predefined templates. Focus on user feedback and iterative improvement.
 - Development of MVP (Minimum Viable Product) with core functionalities
